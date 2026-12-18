@@ -2,7 +2,7 @@
 
 My personal portfolio website featuring my projects, skills, and interactive demos.
 
-<a href="https://chirag-shetty.vercel.app/">
+<a href="https://chiragshetty.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/launch-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/launch-light.svg">
