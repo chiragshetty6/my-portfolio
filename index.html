@@ -1,36 +1,95 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Chirag Shetty — aspiring QA automation engineer, Python, Selenium and PyTest."><title>CHIRAG.exe — Quality is a feature.</title><style>
-:root{color-scheme:dark;--bg:#0a0b10;--panel:#12141d;--ink:#f1f4f0;--muted:#a3a9b7;--acid:#c5ff47;--violet:#b69aff;--line:#303340}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(90deg,#ffffff05 1px,transparent 1px),linear-gradient(#ffffff05 1px,transparent 1px);background-size:48px 48px;z-index:-1}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--violet);outline-offset:4px}header,main,footer{max-width:1200px;margin:auto;padding:0 5vw}header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}.mono,nav,.tag,button,.eyebrow{font-family:ui-monospace,monospace}.logo{font-weight:900;color:var(--acid);text-decoration:none}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--acid)}section{padding:75px 0;border-bottom:1px solid var(--line)}.hero{min-height:70vh;display:grid;grid-template-columns:1.3fr 1fr;gap:35px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.15em;color:var(--acid);text-transform:uppercase}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acid);box-shadow:0 0 18px var(--acid);margin-right:8px}h1{font-size:clamp(3.5rem,9vw,8rem);line-height:.85;letter-spacing:-.085em;margin:25px 0}h1 span{color:var(--acid)}h2{font-size:clamp(2rem,5vw,4rem);line-height:1.05;letter-spacing:-.05em;margin:12px 0 28px}h3{font-size:1.5rem;line-height:1.2;margin:12px 0}p{color:var(--muted)}.btn,button{display:inline-block;border:1px solid var(--acid);background:var(--acid);color:#10120b;padding:12px 19px;font-weight:800;text-decoration:none;cursor:pointer;border-radius:3px}.secondary{background:transparent;color:var(--ink);border-color:var(--line)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.terminal,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.terminal{box-shadow:0 0 70px #aaff0010;transform:rotate(1.5deg)}.bar{padding:12px 18px;border-bottom:1px solid var(--line);font:12px ui-monospace,monospace;color:var(--muted);display:flex;justify-content:space-between}.terminal pre{white-space:pre-wrap;padding:24px;font-size:clamp(12px,1.4vw,15px);line-height:1.9;min-height:240px;margin:0;color:var(--acid)}.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}.strip{display:flex;flex-wrap:wrap;gap:14px 30px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--violet);font:13px ui-monospace,monospace}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.panel{padding:26px}.panel:hover{border-color:var(--violet)}.number{font:42px ui-monospace,monospace;color:var(--violet)}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid var(--line);padding:5px 9px;border-radius:4px;font-size:12px;color:var(--acid)}li{margin:8px 0;color:var(--muted)}.lab{display:grid;grid-template-columns:1fr 1fr;gap:18px}.lab label{display:block;margin:12px 0 4px;font-size:13px}input{width:100%;background:#090a0e;color:var(--ink);border:1px solid var(--line);padding:12px;border-radius:4px;font:inherit}.result{min-height:150px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 ui-monospace,monospace;color:var(--acid)}.fail{color:#ff9baf}.metric{font-size:clamp(3rem,8vw,6rem);line-height:1;color:var(--acid);font-weight:900;letter-spacing:-.07em}.contact a{overflow-wrap:anywhere}footer{padding-top:24px;padding-bottom:24px;color:var(--muted);font-size:12px}.skip{position:absolute;left:10px;top:-100px}.skip:focus{top:10px;background:var(--acid);color:black;padding:10px}@media(max-width:760px){.hero,.grid,.lab{grid-template-columns:1fr}.hero{min-height:0}.terminal{transform:none}header{align-items:flex-start;flex-direction:column}section{padding:48px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}}
-html[data-theme="light"]{color-scheme:light;--bg:#f5f5ef;--panel:#fff;--ink:#161821;--muted:#515664;--acid:#426500;--violet:#6744b5;--line:#d2d5dc}html[data-theme="light"] .btn:not(.secondary),html[data-theme="light"] button:not(.secondary){background:#c5ff47;color:#10120b}html[data-theme="light"] input{background:#f5f5ef}html[data-theme="light"] .fail{color:#a71d43}html[data-theme="light"] body:before{background-image:linear-gradient(90deg,#00000008 1px,transparent 1px),linear-gradient(#00000008 1px,transparent 1px)}#theme-toggle{padding:8px 12px;font-size:12px;white-space:nowrap} .mission{position:relative;overflow:hidden;background:radial-gradient(ellipse at top right,#9871ff20,transparent 65%),var(--panel)}.mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.progress{height:8px;background:var(--line);border-radius:10px;overflow:hidden;margin:15px 0}.progress span{display:block;height:100%;background:var(--acid);transition:width .3s}.choices{display:grid;gap:9px}.choices button{text-align:left;background:transparent;color:var(--ink);border-color:var(--line)}.choices button:hover{border-color:var(--acid)}.choices button:disabled{opacity:.7;cursor:default}.console{height:240px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 ui-monospace,monospace;color:var(--acid)}.command{display:flex;gap:8px;align-items:center}.command input{min-width:0}.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.chips button{font-size:11px;padding:6px 9px}.radar{width:120px;height:120px;position:relative;border:1px solid var(--line);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 18px,var(--line) 19px 20px);overflow:hidden;margin:auto}.radar:after{content:"";position:absolute;inset:0;background:conic-gradient(transparent 65%,#aaff0055);animation:sweep 4s linear infinite}.radar:before{content:"";position:absolute;left:64%;top:30%;width:8px;height:8px;background:var(--acid);border-radius:50%;box-shadow:0 0 15px var(--acid)}@keyframes sweep{to{transform:rotate(360deg)}}.mission-head{display:flex;align-items:center;gap:20px;justify-content:space-between}.scroll-meter{position:fixed;top:0;left:0;height:3px;background:var(--acid);z-index:20;width:0}.scenario{padding:16px;background:var(--bg);border:1px dashed var(--line);border-radius:8px;color:var(--ink)}.statusline{min-height:52px}.score{font:700 26px ui-monospace,monospace;color:var(--acid)}@media(max-width:760px){.mission-grid{grid-template-columns:1fr}.radar{width:80px;height:80px;flex-shrink:0}}@media(prefers-reduced-motion:reduce){.radar:after{animation:none}.progress span{transition:none}}[hidden]{display:none!important}</style></head><body><div class="scroll-meter" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a><header><a class="logo mono" href="#">[ CS / QA ]</a><nav aria-label="Main navigation"><a href="#projects">01 / Work</a><a href="#lab">02 / Lab</a><a href="#mission">Play / Hunt</a><a href="#stack">03 / Stack</a><a href="#contact">04 / Contact</a><button type="button" class="secondary" id="theme-toggle" aria-pressed="true">☀ Light mode</button></nav></header><main id="main"><section class="hero"><div><div class="eyebrow"><span class="dot"></span>Open to entry-level QA roles</div><h1>CHIRAG<br>SHETTY<span>.</span></h1><h3>Quality is a feature. Not an afterthought.</h3><p>2026 Information Science &amp; Engineering graduate building practical skills in Python, Selenium WebDriver and PyTest. I want to help teams ship reliable software.</p><div class="actions"><a class="btn" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#mission">Start bug hunt</a></div></div><div class="terminal"><div class="bar"><span>● ● ●</span><span>chirag@qa-lab:~</span></div><pre id="intro">$ whoami
-Chirag Shetty
-$ cat mission.txt
-Learn. Automate. Validate.
-$ cat stack.txt
-Python / Selenium / PyTest / MySQL
-$ status
-Ready to learn. Ready to contribute.
-<span class="cursor">█</span></pre></div></section><div class="strip"><span>✳ PYTHON</span><span>✳ SELENIUM WEBDRIVER</span><span>✳ PYTEST</span><span>✳ MYSQL</span><span>✳ PAGE OBJECT MODEL</span></div>
-<section id="projects"><div class="eyebrow">01 / Selected work</div><h2>Break it. Understand it.<br>Make it better.</h2><div class="grid"><article class="panel"><div class="number">01.</div><h3>E-commerce Login Automation Testing</h3><p>Automated valid and invalid login scenarios on SauceDemo.</p><ul><li>ID and CSS selector locators</li><li>PyTest browser setup and teardown fixtures</li><li>Assertions for login and error messages</li><li>Page Object Model organization</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">Selenium</span><span class="tag">PyTest</span></div></article><article class="panel"><div class="number">02.</div><h3>E-commerce Product &amp; Cart Automation</h3><p>Automated product browsing and shopping cart workflows.</p><ul><li>Product sorting using Selenium Select</li><li>Add-to-cart operations and cart verification</li><li>PyTest fixtures and assertions</li><li>Reusable Page Object Model structure</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">Selenium</span><span class="tag">PyTest</span></div></article></div></section>
-<section id="lab"><div class="eyebrow">02 / Interactive sandbox</div><h2>You're the tester now.</h2><p>Try a miniature login validation demo. This runs locally in JavaScript; it is not a live Selenium or PyTest execution.</p><div class="lab"><form class="panel" id="test"><h3>Login under test</h3><p>Demo credentials: tester / quality123</p><label for="user">Username</label><input id="user" autocomplete="off" value="tester"><label for="pass">Demo password</label><input id="pass" type="text" autocomplete="off" value="quality123"><div class="actions"><button type="submit">▶ Execute test</button><button type="button" class="secondary" id="suite">Run demo suite</button></div></form><div class="panel"><div class="eyebrow">Execution console</div><pre class="result" id="result" role="status" aria-live="polite">Awaiting execution...</pre></div></div></section>
-<section id="mission"><div class="eyebrow">Bonus level / Interactive experience</div><div class="mission-head"><div><h2>Find the bug.<br>Beat the system.</h2><p>Three fictional QA scenarios. Can you spot every defect?</p></div><div class="radar" aria-hidden="true"></div></div><div class="mission-grid"><article class="panel mission"><div class="bar"><span id="level">MISSION 01 / 03</span><span id="points" class="score">0 XP</span></div><div class="progress" role="progressbar" aria-label="Challenge progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" id="mission-progress"><span id="mission-fill" style="width:0%"></span></div><h3 id="challenge-title"></h3><p class="scenario" id="scenario"></p><div class="choices" id="choices"></div><p class="statusline" id="feedback" role="status"></p><button id="next-mission" type="button" hidden>Next mission →</button><button id="restart-mission" type="button" class="secondary" hidden>Play again ↻</button></article><article class="panel mission"><div class="bar"><span>● ● ●</span><span>INTERACTIVE SHELL / v2.0</span></div><pre class="console" id="shell-output" role="log" aria-label="Terminal output">CHIRAG.exe initialized.
-Type help to explore my portfolio.
-This is a simulated shell, not a real system.</pre><form class="command" id="shell-form"><span aria-hidden="true">$</span><input id="shell-input" aria-label="Terminal command" placeholder="help" autocomplete="off" spellcheck="false"><button type="submit">↵ Run</button></form><div class="chips" id="shell-chips"><button class="secondary" data-cmd="whoami">whoami</button><button class="secondary" data-cmd="skills">skills</button><button class="secondary" data-cmd="projects">projects</button><button class="secondary" data-cmd="pytest">pytest</button><button class="secondary" data-cmd="contact">contact</button></div></article></div></section><section id="stack"><div class="eyebrow">03 / Technical inventory</div><h2>My toolkit.</h2><div class="grid"><div class="panel"><h3>Programming &amp; data</h3><div class="tags"><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">MySQL</span></div></div><div class="panel"><h3>Automation · developing practical skills</h3><div class="tags"><span class="tag">Selenium WebDriver</span><span class="tag">PyTest</span><span class="tag">POM</span><span class="tag">Assertions</span></div></div><div class="panel"><h3>Developer tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">PyCharm</span></div></div><div class="panel"><h3>Beyond the keyboard</h3><p>Dancing, co-curricular activities and event handling. Adaptable and eager to learn.</p></div></div></section>
-<section><div class="eyebrow">04 / Education</div><div class="grid"><div><h2>B.E. / ISE</h2><h3>BGS College of Engineering and Technology</h3><p>Information Science &amp; Engineering · 2022–2026</p></div><div class="panel"><div class="eyebrow">Academic CGPA</div><div class="metric">7.95</div></div></div></section><section id="contact" class="contact"><div class="eyebrow">05 / Establish connection</div><h2>Let's ship something<br>worth testing.</h2><p>Seeking entry-level QA automation engineering opportunities.</p><div class="actions"><a class="btn" href="mailto:chiragshetty62004@gmail.com">Email me ↗</a><a class="btn secondary" href="https://github.com/chiragshetty6">GitHub ↗</a></div></section></main><footer class="mono">CHIRAG.exe / Built for curiosity, quality and continuous learning.</footer><script>
-const themeButton=document.getElementById('theme-toggle');
-function applyTheme(theme){document.documentElement.dataset.theme=theme;themeButton.textContent=theme==='dark'?'☀ Light mode':'☾ Dark mode';themeButton.setAttribute('aria-pressed',String(theme==='dark'));themeButton.setAttribute('aria-label',theme==='dark'?'Switch to light mode':'Switch to dark mode');}
-let savedTheme='dark';try{savedTheme=localStorage.getItem('chirag-theme')||'dark'}catch(e){}applyTheme(savedTheme==='light'?'light':'dark');
-themeButton.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('chirag-theme',next)}catch(e){}});
-
-const user=document.querySelector('#user'),pass=document.querySelector('#pass'),out=document.querySelector('#result');
-function login(u,p){return u==='tester'&&p==='quality123'}
-document.querySelector('#test').addEventListener('submit',e=>{e.preventDefault();const ok=login(user.value,pass.value);out.classList.toggle('fail',!ok);out.textContent='> Checking credentials\n> Expected: access granted\n> Actual: '+(ok?'access granted':'access denied')+'\n\n'+(ok?'PASS':'FAIL')+' — login assertion';});
-document.querySelector('#suite').addEventListener('click',()=>{const cases=[['Valid login','tester','quality123',true],['Invalid password','tester','wrong',false],['Empty username','','quality123',false],['Empty password','tester','',false]];let passed=0;out.textContent=cases.map(([name,u,p,expected])=>{const ok=login(u,p)===expected;passed+=Number(ok);return (ok?'PASS':'FAIL')+' / '+name}).join('\n')+'\n\n'+passed+'/'+cases.length+' demo assertions passed';out.classList.toggle('fail',passed!==cases.length);});
-const missions=[{title:'Authentication anomaly',scenario:'Expected: invalid credentials are rejected. Actual: an incorrect password opens the dashboard.',choices:['Broken authentication validation','Slow page loading','Incorrect font size'],answer:0,why:'Invalid credentials must never grant access.'},{title:'Cart chaos',scenario:'Expected: adding one item increases the cart count by one. Actual: a single click adds two items.',choices:['Missing product image','Duplicate add-to-cart operation','Invalid sorting order'],answer:1,why:'One add action should create exactly one increment.'},{title:'Sorting paradox',scenario:'Expected: price low to high. Actual: ₹900, ₹100, ₹500.',choices:['Login timeout','Empty shopping cart','Incorrect ascending sort'],answer:2,why:'Numeric ascending order should be ₹100, ₹500, ₹900.'}];
-let missionIndex=0,xp=0,answered=false;
-const el=id=>document.getElementById(id);
-function renderMission(){answered=false;const m=missions[missionIndex];el('level').textContent='MISSION 0'+(missionIndex+1)+' / 03';el('challenge-title').textContent=m.title;el('scenario').textContent=m.scenario;el('feedback').textContent='Select the defect to investigate.';el('choices').replaceChildren();el('next-mission').hidden=true;el('restart-mission').hidden=true;m.choices.forEach((label,i)=>{const b=document.createElement('button');b.type='button';b.textContent=String.fromCharCode(65+i)+' / '+label;b.addEventListener('click',()=>{if(answered)return;answered=true;const correct=i===m.answer;if(correct)xp+=100;el('points').textContent=xp+' XP';el('feedback').textContent=(correct?'✓ Correct. ':'✗ Not quite. ')+m.why;Array.from(el('choices').children).forEach((item,j)=>{item.disabled=true;if(j===m.answer)item.style.borderColor='var(--acid)'});el('mission-fill').style.width=((missionIndex+1)/missions.length*100)+'%';el('mission-progress').setAttribute('aria-valuenow',String(missionIndex+1));if(missionIndex===missions.length-1){el('feedback').textContent+=' Mission complete: '+xp+'/300 XP.';el('restart-mission').hidden=false}else el('next-mission').hidden=false});el('choices').append(b)})}
-el('next-mission').addEventListener('click',()=>{missionIndex++;renderMission();el('choices').firstElementChild.focus()});el('restart-mission').addEventListener('click',()=>{missionIndex=0;xp=0;el('points').textContent='0 XP';el('mission-fill').style.width='0%';el('mission-progress').setAttribute('aria-valuenow','0');renderMission();el('choices').firstElementChild.focus()});renderMission();
-const commands={help:'Commands: whoami, skills, projects, pytest, contact, clear, theme, hunt, education',whoami:'Chirag Shetty | 2026 ISE graduate | Aspiring QA automation engineer',skills:'Python / HTML / MySQL / Git / Selenium WebDriver and PyTest (practical learning)',projects:'01 Login automation — SauceDemo, fixtures, assertions, POM.\n02 Product & cart automation — sorting, add-to-cart, verification.',pytest:'SIMULATED test report\nPASS valid login\nPASS invalid login rejection\nPASS empty username rejection\n3 demo assertions illustrated; no live PyTest execution.',contact:'chiragshetty62004@gmail.com | github.com/chiragshetty6',education:'BGS College of Engineering and Technology | B.E. ISE | 2022–2026 | CGPA 7.95'};
-function runCommand(raw){const cmd=raw.trim().toLowerCase();if(!cmd)return;const output=el('shell-output');if(cmd==='clear'){output.textContent='';return}let response;if(cmd==='theme'){themeButton.click();response='Theme switched.'}else if(cmd==='hunt'){el('mission').scrollIntoView();response='Bug hunt is ready.'}else response=Object.prototype.hasOwnProperty.call(commands,cmd)?commands[cmd]:'Unknown command. Type help.';output.textContent=(output.textContent+'\n$ '+cmd+'\n'+response).slice(-6000);output.scrollTop=output.scrollHeight}
-el('shell-form').addEventListener('submit',e=>{e.preventDefault();runCommand(el('shell-input').value);el('shell-input').value=''});el('shell-chips').addEventListener('click',e=>{const b=e.target.closest('button[data-cmd]');if(b)runCommand(b.dataset.cmd)});function scrollMeter(){const max=document.documentElement.scrollHeight-innerHeight;document.querySelector('.scroll-meter').style.width=(max>0?Math.min(100,Math.max(0,scrollY/max*100)):0)+'%'}addEventListener('scroll',scrollMeter,{passive:true});addEventListener('resize',scrollMeter);scrollMeter();
-</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chirag Shetty — Software Engineer</title>
+<meta name="description" content="Chirag Shetty builds Python applications, Flask APIs and MySQL databases. Explore a gym management system and e-commerce automation projects.">
+<script>try { if(localStorage.getItem('chirag-theme')==='light') document.documentElement.dataset.theme='light' } catch {}</script>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<script defer src="knot.js"></script>
+</head>
+<body id="top">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM13 2v6h6M9 12h6M9 16h4"/></symbol>
+</svg>
+<header>
+<a class="brand" href="#top" aria-label="Chirag Shetty home">CS<span>.</span></a>
+<nav><a href="#projects">Work</a><a href="#stack">Skills</a><a href="#about">About</a></nav>
+<div class="row">
+<button id="theme" aria-label="Switch theme">
+<svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+<svg class="moon" viewBox="0 0 24 24"><path d="M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z"/></svg>
+</button>
+<a class="pill" href="#contact">Let's talk <svg><use href="#ne"/></svg></a></div>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="status"><i></i> Available for work</div>
+<h1>Chirag <em>Shetty</em></h1>
+<h2>Software Engineer</h2>
+<p>I build backend systems with Python, Flask and MySQL, and automate browser workflows with Selenium.</p>
+<div class="row"><a class="pill solid" href="#projects">View projects <svg><use href="#down"/></svg></a>
+<a class="pill" href="Chirag-Shetty-Resume.pdf" target="_blank" rel="noopener"><svg><use href="#doc"/></svg> Résumé</a></div>
+</div>
+<figure>
+<canvas tabindex="0" aria-label="A three-dimensional knot of violet particles. Drag or use arrow keys to rotate."></canvas>
+<figcaption><svg viewBox="0 0 24 24"><path d="M5 9c-5 2-5 6 0 8s14 1 17-2-1-6-7-7M2 9l4-1-1 4M12 4v16"/></svg> Drag to rotate <button id="pause" aria-label="Pause animation">Ⅱ</button></figcaption>
+</figure>
+</section>
+<section id="projects">
+<h2>Selected <em>work</em><sup>02</sup></h2>
+<div class="projects">
+<article>
+<div class="demo gym" id="lab">
+<div class="window">
+<div class="bar"><b>Gym dashboard</b><small>Sample data</small></div>
+<div class="stats"><div>Members<strong>128</strong></div><div>Visits<strong id="visits">42</strong></div><div>Expiring<strong>09</strong></div></div>
+<div class="bars" aria-hidden="true"></div>
+<div class="bar"><span id="attendance" role="status">Today’s check-ins</span><button id="check">+ Check in</button></div>
+</div></div>
+<label>01 &nbsp; / &nbsp; Backend development</label>
+<h3>Gym Management System</h3>
+<p>I built a local Flask app for managing members, trainers, payments and attendance. It calculates membership expiry dates and tracks unpaid balances.</p>
+<details><summary>How it works</summary><p>Admins sign in with session-based access. The app stores hashed passwords and validates JSON requests before updating MySQL through parameterized queries. Relational constraints keep records consistent.</p></details>
+<a href="https://github.com/chiragshetty6/gym-management-system">View source <svg><use href="#ne"/></svg></a>
+</article>
+<article>
+<div class="demo tests" id="mission">
+<div class="window">
+<div class="bar"><b>Workflow checks</b><small>Simulation</small></div>
+<div id="checks"></div>
+<div class="bar"><span id="report" role="status">4 checks ready</span><button id="run">▷ Run demo</button></div>
+</div></div>
+<label>02 &nbsp; / &nbsp; Test automation</label>
+<h3>E-commerce Workflow Automation</h3>
+<p>I wrote Selenium tests for SauceDemo that check valid and invalid logins, sort products by name and verify that the right item reaches the cart.</p>
+<details><summary>How it works</summary><p>Page objects keep selectors and browser actions in one place. PyTest fixtures handle browser setup and teardown, while assertions check the results of each workflow.</p></details>
+<a href="https://github.com/chiragshetty6/login-automation-testing">Login tests <svg><use href="#ne"/></svg></a>
+<a href="https://github.com/chiragshetty6/cart-automation-testing">Cart tests <svg><use href="#ne"/></svg></a>
+</article></div>
+</section>
+<section id="stack" class="split"><h2>Technical <em>skills</em></h2>
+<dl>
+<dt>Backend</dt><dd>Python, Flask, REST APIs</dd>
+<dt>Data</dt><dd>SQL, MySQL, relational design, joins</dd>
+<dt>Web</dt><dd>HTML, CSS</dd>
+<dt>Testing</dt><dd>Selenium WebDriver, PyTest, Page Object Model</dd>
+<dt>Tools</dt><dd>Git, GitHub, VS Code, PyCharm</dd>
+</dl></section>
+<section id="about" class="split"><h2>About <em>me</em></h2>
+<div><p>I graduated in 2026 with a degree in Information Science and Engineering. I’m looking for my first software engineering role in backend or application development.</p>
+<p>Outside of coding, I’ve been involved in dance and coordinating college events.</p>
+<h3>BGS College of Engineering and Technology</h3>
+<p>B.E. &nbsp; · &nbsp; 2022–2026 &nbsp; · &nbsp; CGPA 7.95</p></div></section>
+<section id="contact"><h2>Let’s <em>talk.</em></h2>
+<a href="mailto:chiragshetty62004@gmail.com">chiragshetty62004@gmail.com <svg><use href="#ne"/></svg></a>
+<a href="https://github.com/chiragshetty6">GitHub <svg><use href="#ne"/></svg></a>
+<a href="Chirag-Shetty-Resume.pdf" download>Download résumé <svg><use href="#down"/></svg></a>
+</section>
+</main><footer>© 2026 Chirag Shetty <a href="#top">Back to top ↑</a></footer>
+</body></html>
