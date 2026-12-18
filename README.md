@@ -2,7 +2,13 @@
 
 My personal portfolio website featuring my projects, skills, and interactive demos.
 
-[![Launch Portfolio](https://img.shields.io/badge/LAUNCH_PORTFOLIO-C5FF47?style=for-the-badge&logo=googlechrome&logoColor=black)](https://chirag-shetty.vercel.app/)
+<a href="https://chirag-shetty.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/launch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/launch-light.svg">
+    <img src="./assets/launch-light.svg" alt="Launch Portfolio" width="194" height="50">
+  </picture>
+</a>
 
 ## Features
 
