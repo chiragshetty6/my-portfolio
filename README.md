@@ -2,7 +2,7 @@
 
 My personal portfolio website featuring my projects, skills, and interactive demos.
 
-[![Launch Portfolio](https://img.shields.io/badge/LAUNCH_PORTFOLIO-C5FF47?style=for-the-badge&logo=googlechrome&logoColor=black)](https://chiragshetty.is-a.dev/)
+[![Launch Portfolio](https://img.shields.io/badge/LAUNCH_PORTFOLIO-C5FF47?style=for-the-badge&logo=googlechrome&logoColor=black)](https://chirag-shetty.vercel.app/)
 
 ## Features
 
